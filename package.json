@@ -15,10 +15,10 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "sass": "^1.109.0",
-    "shaders": "^5.2.0"
+    "shaders": "^5.1.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.12",
+    "@biomejs/biome": "2.6.11",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
@@ -27,5 +27,5 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@10.34.10"
+  "packageManager": "pnpm@12.30.1"
 }
