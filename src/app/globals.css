@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* The shader background is always dark, so the site only has a dark palette. */
+  color-scheme: dark;
+
+  --background: #050f0a;
+  --foreground: #f1f1f1;
   --primary: #509573;
 
   scroll-behavior: smooth;
@@ -21,13 +24,6 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #050f0a;
-    --foreground: #f1f1f1;
-  }
 }
 
 body {
