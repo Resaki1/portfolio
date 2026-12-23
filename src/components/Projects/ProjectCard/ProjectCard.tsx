@@ -60,7 +60,7 @@ export default function ProjectCard({
                 href={link}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Visit ${title} (opens in a new tab)`}
+                aria-label={`Visit project: ${title} (opens in a new tab)`}
               >
                 Visit project <span aria-hidden="true">↗</span>
               </a>

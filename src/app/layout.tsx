@@ -6,12 +6,12 @@ import Navbar from "@/components/Navbar/Navbar";
 const Biryani = localFont({
   src: [
     {
-      path: "../assets/fonts/Biryani-Regular.ttf",
+      path: "../assets/fonts/Biryani-Regular.woff2",
       weight: "400",
       style: "normal",
     },
     {
-      path: "../assets/fonts/Biryani-ExtraBold.ttf",
+      path: "../assets/fonts/Biryani-ExtraBold.woff2",
       weight: "700",
       style: "normal",
     },
