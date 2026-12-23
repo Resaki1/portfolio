@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# resized images (scripts/resize-images.mjs)
+/public/images/generated/
+
+# wrangler
+.wrangler/

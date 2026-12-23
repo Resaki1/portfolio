@@ -1,14 +1,9 @@
-import type { StaticImageData } from "next/image";
-import blockalot from "../../../../public/images/projects/blockalot.webp";
-import scrumlr from "../../../../public/images/projects/scrumlr.webp";
-import stellarNomad from "../../../../public/images/projects/stellar-nomad.webp";
-
 export interface Project {
   title: string;
   description: string;
   contribution: string;
   contributionLabel?: string;
-  image: StaticImageData;
+  image: { src: string; width: number; height: number };
   imageAlt: string;
   technologies: string[];
   link?: string;
@@ -21,7 +16,11 @@ export const PROJECTS: Project[] = [
     description: "Open-source retrospective tool for agile teams.",
     contribution:
       "Developed major features, designed parts of the UI, and built a 3D mixed-reality interface.",
-    image: scrumlr,
+    image: {
+      src: "/images/projects/scrumlr.webp",
+      width: 3600,
+      height: 2262,
+    },
     imageAlt:
       "Scrumlr retrospective board with shared notes across meeting columns",
     link: "https://scrumlr.io/",
@@ -32,7 +31,11 @@ export const PROJECTS: Project[] = [
     title: "BLOCKALOT",
     description: "Helping teachers bring virtual worlds into the classroom.",
     contribution: "Designed the UI and developed most of the Vue frontend.",
-    image: blockalot,
+    image: {
+      src: "/images/projects/blockalot.webp",
+      width: 1216,
+      height: 787,
+    },
     imageAlt: "BLOCKALOT landing page for creating virtual learning worlds",
     technologies: ["Vue", "TypeScript"],
   },
@@ -42,7 +45,11 @@ export const PROJECTS: Project[] = [
       "Exploring space through a browser, grounded in scientific realism.",
     contribution: "A personal 3D space exploration game built with WebGPU.",
     contributionLabel: "The project",
-    image: stellarNomad,
+    image: {
+      src: "/images/projects/stellar-nomad.webp",
+      width: 1286,
+      height: 833,
+    },
     imageAlt: "A spacecraft orbiting a planet in Stellar Nomad",
     technologies: ["Next.js", "TypeScript", "WebGPU"],
     link: "https://stellar-nomad.com/",

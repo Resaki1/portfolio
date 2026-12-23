@@ -3,9 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "images": "node scripts/resize-images.mjs",
+    "dev": "pnpm images && next dev",
+    "build": "pnpm images && next build",
+    "start": "pnpm dlx wrangler@4 dev",
     "lint": "biome check",
     "format": "biome format --write"
   },
@@ -24,6 +25,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "babel-plugin-react-compiler": "1.0.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2"
   },

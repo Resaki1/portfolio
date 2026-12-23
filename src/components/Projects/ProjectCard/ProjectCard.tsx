@@ -25,7 +25,7 @@ export default function ProjectCard({
     >
       <div className="project-visual">
         <Image
-          src={image}
+          {...image}
           alt={imageAlt}
           sizes={
             featured
