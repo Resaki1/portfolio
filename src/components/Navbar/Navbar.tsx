@@ -57,13 +57,13 @@ export default function Navbar() {
     <nav ref={navRef} className="nav">
       <ul className={isAtTop ? "row" : "column"}>
         <li style={{ viewTransitionName: "nav-item-1" }}>
-          <a href="#about">ABOUT ME</a>
+          <a href="/#about">ABOUT ME</a>
         </li>
         <li style={{ viewTransitionName: "nav-item-2" }}>
-          <a href="#projects">PROJECTS</a>
+          <a href="/#projects">PROJECTS</a>
         </li>
         <li style={{ viewTransitionName: "nav-item-3" }}>
-          <a href="#contact">CONTACT</a>
+          <a href="/#contact">CONTACT</a>
         </li>
       </ul>
       <div className="nav-background" />

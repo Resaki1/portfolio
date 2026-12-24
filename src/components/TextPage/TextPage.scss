@@ -1,0 +1,102 @@
+.text-page {
+  max-width: 48rem;
+  margin: 10rem var(--half-goldenratio-b) 6rem;
+  line-height: 2;
+
+  h1,
+  h2 {
+    overflow-wrap: break-word;
+  }
+
+  h1 {
+    margin-bottom: 1rem;
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+    line-height: 1.4;
+  }
+
+  h2 {
+    margin: 2rem 0 0;
+    font-size: 1.25rem;
+  }
+
+  p,
+  ul {
+    margin: 0;
+  }
+
+  ul {
+    padding-left: 1.25rem;
+    list-style: disc;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-color: var(--primary);
+    text-underline-offset: 0.3em;
+    overflow-wrap: anywhere;
+
+    &:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 5px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    margin-inline: clamp(1.5rem, 6vw, 4rem);
+  }
+}
+
+.contact-form {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1rem;
+
+  label {
+    display: grid;
+    gap: 0.5rem;
+    font-weight: 700;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid color-mix(in srgb, var(--foreground) 45%, transparent);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--foreground);
+    font: inherit;
+    font-weight: 400;
+
+    &:focus-visible {
+      border-color: var(--primary);
+      outline: 2px solid var(--primary);
+    }
+  }
+
+  button {
+    justify-self: start;
+    min-height: 44px;
+    padding: 0.75rem 1.25rem;
+    border: 1px solid var(--primary);
+    border-radius: 4px;
+    background: var(--primary);
+    color: var(--background);
+    cursor: pointer;
+
+    &:hover {
+      background: var(--background);
+      color: var(--primary);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 5px;
+    }
+  }
+
+  /* Hidden from people, but spam bots tend to fill it in. */
+  .contact-form-trap {
+    display: none;
+  }
+}

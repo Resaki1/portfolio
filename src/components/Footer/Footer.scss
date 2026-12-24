@@ -1,0 +1,28 @@
+.footer {
+  margin: auto var(--half-goldenratio-b) 0;
+  padding-block: 1.5rem 3rem;
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+
+    &:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 5px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    margin-inline: clamp(1.5rem, 6vw, 4rem);
+  }
+}
