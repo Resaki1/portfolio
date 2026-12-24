@@ -34,7 +34,7 @@ export default function Impressum() {
       <h2>Wirtschafts-Identifikationsnummer</h2>
       <p>
         Wirtschafts-Identifikationsnummer gemäß § 139c Abgabenordnung:
-        DE438915613
+        DE438915613-00001
       </p>
     </TextPage>
   );

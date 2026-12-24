@@ -53,6 +53,10 @@ export default function Datenschutz() {
         Interesse liegt im sicheren und zuverlässigen Betrieb der Website.
       </p>
       <p>
+        Die Zugriffsdaten sind für den Betreiber dieser Website höchstens 31
+        Tage abrufbar, zusammengefasste Tageszahlen etwa ein Jahr.
+      </p>
+      <p>
         Cloudflare wird als Auftragsverarbeiter auf Grundlage eines{" "}
         <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">
           Vertrags zur Auftragsverarbeitung
@@ -78,7 +82,8 @@ export default function Datenschutz() {
         gespeichert. Die Auswertung zeigt nur zusammengefasste Zahlen und
         erlaubt keinen Rückschluss auf einzelne Personen. Rechtsgrundlage ist
         Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt darin, die
-        Reichweite der Website zu verstehen und sie zu verbessern.
+        Reichweite der Website zu verstehen und sie zu verbessern. Die Statistik
+        ist etwa sechs Monate abrufbar.
       </p>
 
       <h2>5. Kontakt per E-Mail und Kontaktformular</h2>
@@ -103,8 +108,14 @@ export default function Datenschutz() {
         <a href="https://www.apple.com/legal/privacy/de-ww/">
           Datenschutzrichtlinie von Apple
         </a>
-        . Die Nachrichten werden gelöscht, sobald die Anfrage erledigt ist und
-        keine gesetzlichen Aufbewahrungspflichten bestehen.
+        .{" "}
+      </p>
+      <p>
+        Die Nachrichten werden gelöscht, sobald die Anfrage erledigt ist. Müssen
+        sie aus handels- oder steuerrechtlichen Gründen länger aufbewahrt
+        werden, geschieht dies auf Grundlage von Art. 6 Abs. 1 lit. c DSGVO bis
+        zum Ende der gesetzlichen Frist. Technische Versandprotokolle bei
+        Cloudflare sind höchstens 31 Tage abrufbar.
       </p>
 
       <h2>6. Übermittlung in die USA</h2>
@@ -127,7 +138,7 @@ export default function Datenschutz() {
       <h2>8. Ihre Rechte</h2>
       <p>Sie haben nach der DSGVO das Recht auf:</p>
       <ul>
-        <li>Auskunft über Ihre Daten (Art. 15)</li>
+        <li>Auskunft über Ihre Daten und eine Kopie davon (Art. 15)</li>
         <li>Berichtigung unrichtiger Daten (Art. 16)</li>
         <li>Löschung (Art. 17)</li>
         <li>Einschränkung der Verarbeitung (Art. 18)</li>
